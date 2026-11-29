@@ -104,11 +104,8 @@ Los comprobantes muestran el estado de cada operación, el titular, la referenci
 
 ## Ejecución
 
-1. Abrir el proyecto en IntelliJ IDEA.
-2. Verificar que las cinco clases estén dentro del proyecto.
-3. Ejecutar el método `main()` de la clase `Main`.
-4. Observar los comprobantes de pagos aprobados y rechazados.
-5. Revisar el resumen de operaciones y los saldos finales.
+<img width="668" height="699" alt="image" src="https://github.com/user-attachments/assets/99043621-58c8-4e7d-87a9-f4c1dacc7c3e" />
+<img width="519" height="469" alt="image" src="https://github.com/user-attachments/assets/25b45658-ee5e-42a6-926f-9a64869793aa" />
 
 ## Objetivo del ejercicio
 
